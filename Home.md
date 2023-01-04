@@ -2,6 +2,8 @@ This Mod for TIBCO Spotfire® can be used to display a set of selectable tags th
 
 Each tag represents a unique comma separated value in a column. Selecting a tag will mark all rows where the corresponding value occurs. This marking can then be used to limit the data displayed in other visualizations.
 
+<img src="https://community.tibco.com/servlet/rtaImage?eid=ka64z0000008RhP&feoid=00N4z000003259u&refid=0EM4z000003UmPM" alt="Tag Mod for TIBCO Spotfire®" width="520" height="325">
+
 # Installation
 
 ## Opening the visualization in TIBCO Spotfire® Analyst
@@ -42,6 +44,10 @@ Let's say we have data about the people and their pets:
 
 A basic tag visualization can be configured to show one tag per Pet with the following settings:
 * Tags = Pet
+
+The resulting tag list will look like this:
+
+<img src="https://community.tibco.com/servlet/rtaImage?eid=ka54z000000CucE&feoid=00N4z000003259m&refid=0EM4z000003W8ar" alt="Tag Mod for TIBCO Spotfire®" width="280" height="65">
 
 # Configuration
 
