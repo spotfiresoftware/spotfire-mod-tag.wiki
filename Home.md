@@ -43,8 +43,6 @@ Let's say we have data about the people and their pets:
 A basic tag visualization can be configured to show one tag per Pet with the following settings:
 * Tags = Pet
 
-The resulting tag list will look like this:
-
 # Configuration
 
 The visualization can be configured by setting the tag axis.
