@@ -51,5 +51,5 @@ The visualization can be configured by setting the tag axis.
 # Usage
 
 ## Marking
-* Clicking on a tag will mark all rows with the corresponding key value in all other visualizations that uses the same marking. You can mark several tags by Ctrl-clicking on them. Tags are displayed as marked when some or all rows corresponding to that tag are marked. If any rows are marked then the background color will change, and if all rows are marked the text will also change.
+* Clicking on a tag will mark all rows with the corresponding key value in all other visualizations that uses the same marking. You can mark several tags by Ctrl-clicking on them. Tags are displayed as marked when some or all rows corresponding to that tag are marked. If any corresponding rows are marked then the background color will change, and if all corresponding rows are marked the text color will also change.
 * Clicking outside the tags will unmark all rows. 
